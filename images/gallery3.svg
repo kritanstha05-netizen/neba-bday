@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+  <defs>
+    <linearGradient id="g6" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#fff0d5" />
+      <stop offset="100%" stop-color="#d0f1ff" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" rx="30" fill="url(#g6)" />
+  <path d="M130 250c55-90 130-110 210-90 70 18 100 70 120 120" fill="none" stroke="#7c5cff" stroke-width="28" stroke-linecap="round" />
+  <circle cx="420" cy="170" r="70" fill="#fff" opacity="0.9" />
+  <text x="50%" y="370" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="34" fill="#6b3f7a">Favorite place</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+  <defs>
+    <linearGradient id="g4" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#fbe1ff" />
+      <stop offset="100%" stop-color="#c8e8ff" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" rx="30" fill="url(#g4)" />
+  <path d="M180 260c40-90 140-110 220-70s110 140 40 160" fill="none" stroke="#ff93d1" stroke-width="28" stroke-linecap="round" />
+  <circle cx="140" cy="160" r="56" fill="#fff" opacity="0.9" />
+  <text x="50%" y="370" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="34" fill="#6b3f7a">Trip memory</text>
+</svg>

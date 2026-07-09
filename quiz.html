@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fun Quiz</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="confetti-container"></div>
+    <div id="heart-container"></div>
+    <div class="audio-control">
+      <audio id="birthday-audio" loop preload="auto">
+        <source src="audio/I Wanna Be Yours.mp3" type="audio/mpeg" />
+      </audio>
+      <button id="music-button" class="audio-button" type="button" aria-label="Play music" title="Play music">🔈</button>
+    </div>
+    <main class="page-container">
+      <section class="hero" id="hero">
+        <div class="hero-copy">
+          <p class="subtle">A little fun</p>
+          <h1>How well do you know us?</h1>
+          <p class="hero-text">
+            Take a quick quiz about our story and a few things that make us special.
+          </p>
+        </div>
+      </section>
+
+      <section class="quiz-card">
+        <form id="quiz-form">
+          <div class="quiz-question">
+            <p>1. Who's more stubborn?</p>
+            <label><input type="radio" name="q1" value="a" required /> A. You</label>
+            <label><input type="radio" name="q1" value="a" /> B. Me(sometimes😁)</label>
+            <label><input type="radio" name="q1" value="a" /> C. We're both stubborn</label>
+          </div>
+
+          <div class="quiz-question">
+            <p>2. Which nickname do I call you the most?</p>
+            <label><input type="radio" name="q2" value="a" required /> A. Love</label>
+            <label><input type="radio" name="q2" value="b" /> B. Baby</label>
+            <label><input type="radio" name="q2" value="c" /> C. Princess</label>
+          </div>
+
+          <div class="quiz-question">
+            <p>3. Which of these is my favorite thing about you?</p>
+            <label><input type="radio" name="q3" value="a" required /> A. Your laugh</label>
+            <label><input type="radio" name="q3" value="b" /> B. Your kindness</label>
+            <label><input type="radio" name="q3" value="c" /> C. Your tantrums</label>
+          </div>
+
+          <div class="quiz-question">
+            <p>4. What dessert do we usually share?</p>
+            <label><input type="radio" name="q4" value="a" required /> A. Chocolate cake</label>
+            <label><input type="radio" name="q4" value="b" /> B. Ice cream</label>
+            <label><input type="radio" name="q4" value="c" /> C. Fruit tart</label>
+          </div>
+
+          <div class="quiz-question">
+            <p>5. What's one thing we should definitely do before we're old?</p>
+            <label><input type="radio" name="q5" value="a" required /> A. Surfing</label>
+            <label><input type="radio" name="q5" value="a" /> B. Bungee jumping</label>
+            <label><input type="radio" name="q5" value="a" /> C. Skydiving</label>
+          </div>
+
+          <div class="quiz-question">
+            <p>6. Which movie genre do we prefer?</p>
+            <label><input type="radio" name="q6" value="a" required /> A. Romance</label>
+            <label><input type="radio" name="q6" value="b" /> B. Comedy</label>
+            <label><input type="radio" name="q6" value="c" /> C. Horror</label>
+          </div>
+
+          <div class="quiz-question">
+            <p>7. What would make you even more happier today?</p>
+            <label><input type="radio" name="q7" value="a" required /> A. A surprise 
+            </label>
+            <label><input type="radio" name="q7" value="b" /> B. Sexy time</label>
+            <label><input type="radio" name="q7" value="c" /> C. Yummy Food</label>
+          </div>
+
+          <div class="quiz-question">
+            <p>8. Which season do we love most?</p>
+            <label><input type="radio" name="q8" value="a" required /> A. Summer</label>
+            <label><input type="radio" name="q8" value="b" /> B. Winter</label>
+            <label><input type="radio" name="q8" value="c" /> C. Autumn</label>
+          </div>
+
+          <div class="quiz-question">
+            <p>9. What's our favorite drink?</p>
+            <label><input type="radio" name="q9" value="a" required /> A. Coffee</label>
+            <label><input type="radio" name="q9" value="b" /> B.Green Tea</label>
+            <label><input type="radio" name="q9" value="c" /> C. Coke</label>
+          </div>
+
+          <div class="quiz-question">
+            <p>10. Final Question, Will you keep making beautiful memories with me?</p>
+            <label><input type="radio" name="q10" value="a" required /> A. Yes😘</label>
+            <label><input type="radio" name="q10" value="a" /> B. Of course💕</label>
+            <label><input type="radio" name="q10" value="a" /> C. Absolutely❤️</label>
+          </div>
+
+          <button type="submit" class="primary-button">Submit answers</button>
+        </form>
+        <div id="quiz-result" class="quiz-result"></div>
+      </section>
+
+      <footer class="page-footer page-nav">
+        <a href="gallery.html" class="nav-button prev">← Previous</a>
+        <a href="surprise.html" class="nav-button next">Next →</a>
+      </footer>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

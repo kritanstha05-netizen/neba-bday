@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Surprise</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="confetti-container"></div>
+    <div id="heart-container"></div>
+    <div class="audio-control">
+      <audio id="birthday-audio" loop preload="auto">
+        <source src="audio/yung kai - blue (official music video).mp3" type="audio/mpeg" />
+      </audio>
+      <button id="music-button" class="audio-button" type="button" aria-label="Play music" title="Play music">🔈</button>
+    </div>
+    <main class="page-container">
+      <section class="hero" id="hero">
+        <div class="hero-copy">
+          <p class="subtle">The final surprise</p>
+          <h1>Hehehehaha Surprise!</h1>
+          <p class="hero-text">
+             Final birthday surprise. Press the button when you’re ready to unlock it.
+          </p>
+        </div>
+      </section>
+
+      <section class="surprise-card">
+        <button id="reveal-surprise" class="primary-button">Open your surprise</button>
+        <div id="surprise-content" class="surprise-content">
+          <h2>Happy Birthday my love!</h2>
+          <p>
+            Kiss me to unlock the surprise😘😘😁
+          </p>
+          <a href="end.html" class="primary-button" style="margin-top: 24px; display: inline-block;">Continue →</a>
+        </div>
+      </section>
+
+      <footer class="page-footer page-nav">
+        <a href="quiz.html" class="nav-button prev">← Previous</a>
+        <a href="end.html" class="nav-button next">Next →</a>
+      </footer>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

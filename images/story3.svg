@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+  <defs>
+    <linearGradient id="g3" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#ffe6c8" />
+      <stop offset="100%" stop-color="#d5f9d8" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" rx="30" fill="url(#g3)" />
+  <path d="M420 120c-65 15-115 80-135 150-15 50-90 34-85-20" fill="none" stroke="#8f59ff" stroke-width="28" stroke-linecap="round" />
+  <circle cx="380" cy="260" r="72" fill="#fff" opacity="0.9" />
+  <text x="50%" y="380" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="36" fill="#5b3974">Milestone</text>
+</svg>

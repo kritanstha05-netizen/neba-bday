@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#ffd7f0" />
+      <stop offset="100%" stop-color="#d7e8ff" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" rx="30" fill="url(#g)" />
+  <circle cx="160" cy="190" r="90" fill="#fff" opacity="0.9" />
+  <rect x="320" y="120" width="220" height="160" rx="24" fill="#fff" opacity="0.85" />
+  <text x="50%" y="360" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="36" fill="#6b3f7a">How we met</text>
+</svg>
